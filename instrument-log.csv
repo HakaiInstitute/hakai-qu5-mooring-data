@@ -1,23 +1,23 @@
-instrument_manufacturer,instrument_model,instrument_sn,station,target_depth,deployment_time,comment,correction,db_table
-Onset,Tidbit,20392462,QU5_Mooring,-0.5,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392463,QU5_Mooring,0.3,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392464,QU5_Mooring,2,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20136103,QU5_Mooring,2,2021-06-16T02:00:00 -08:00,,,onset
-Onset,Tidbit,20392465,QU5_Mooring,5,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392466,QU5_Mooring,7.5,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392467,QU5_Mooring,10,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392468,QU5_Mooring,15,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392469,QU5_Mooring,20,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392470,QU5_Mooring,25,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392471,QU5_Mooring,30,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392472,QU5_Mooring,40,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392473,QU5_Mooring,50,2018-04-10T09:00:00 -07:00,,,onset
-Onset,Tidbit,20392474,QU5_Mooring,60,2018-04-10T09:00:00 -07:00,,,onset
-PME,MiniDot,7450-034219,QU5_Mooring,2,2021-06-15T21:15:00 -00:00,,,minidot
-PME,MiniDot,7450-647102,QU5_Mooring,20,2021-06-15T21:15:00 -00:00,,,minidot
-PME,MiniDot,7450-814962,QU5_Mooring,60,2021-06-15T21:15:00 -00:00,,,minidot
-Van Essen,CTD-Divers,X2427,QU5_Mooring,2,2021-07-27T00:00:00 -08:00,,,ctddivers
-Van Essen,CTD-Divers,X2431,QU5_Mooring,60,2021-07-27T00:00:00 -08:00,,,ctddivers
-Van Essen,CTD-Divers,X2439,QU5_Mooring,20,2021-07-27T00:00:00 -08:00,,,ctddivers
-Van Essen,CTD-Divers,V8967,QU5_Mooring,60,2019/07/17 00:00:00.0 +00:00,,,ctddivers
-Van Essen,CTD-Divers,V8975,QU5_Mooring,5,2019/07/17 00:00:00.0 +00:00,,,ctddivers
+instrument_manufacturer,instrument_model,instrument_sn,station,target_depth,deployment_time,comment,correction,db_table,table_type
+Onset,Tidbit,20392462,QU5_Mooring,-0.5,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_Air,temperature
+Onset,Tidbit,20392463,QU5_Mooring,0.3,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_0_3m,temperature
+Onset,Tidbit,20392464,QU5_Mooring,2,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_2m,temperature
+Onset,Tidbit,20136103,QU5_Mooring,2,2021-06-16T02:00:00 -08:00,,,QU5_Mooring_2m,temperature
+Onset,Tidbit,20392465,QU5_Mooring,5,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_5m,temperature
+Onset,Tidbit,20392466,QU5_Mooring,7.5,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_7_5m,temperature
+Onset,Tidbit,20392467,QU5_Mooring,10,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_10m,temperature
+Onset,Tidbit,20392468,QU5_Mooring,15,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_15m,temperature
+Onset,Tidbit,20392469,QU5_Mooring,20,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_20m,temperature
+Onset,Tidbit,20392470,QU5_Mooring,25,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_25m,temperature
+Onset,Tidbit,20392471,QU5_Mooring,30,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_30m,temperature
+Onset,Tidbit,20392472,QU5_Mooring,40,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_40m,temperature
+Onset,Tidbit,20392473,QU5_Mooring,50,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_50m,temperature
+Onset,Tidbit,20392474,QU5_Mooring,60,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_60m,temperature
+PME,MiniDot,7450-034219,QU5_Mooring,1,2021-06-15T21:15:00 -00:00,,,QU5_Mooring_MiniDot_1m,minidot
+PME,MiniDot,7450-647102,QU5_Mooring,20,2021-06-15T21:15:00 -00:00,,,QU5_Mooring_MiniDot_20m,minidot
+PME,MiniDot,7450-814962,QU5_Mooring,60,2021-06-15T21:15:00 -00:00,,,QU5_Mooring_MiniDot_60,minidot
+Van Essen,CTD-Divers,X2427,QU5_Mooring,1,2021-07-27T00:00:00 -08:00,,,QU5_Mooring_CTDDivers_1m,ctd
+Van Essen,CTD-Divers,X2431,QU5_Mooring,60,2021-07-27T00:00:00 -08:00,,,QU5_Mooring_CTDDivers_60m,ctd
+Van Essen,CTD-Divers,X2439,QU5_Mooring,20,2021-07-27T00:00:00 -08:00,,,QU5_Mooring_CTDDivers_20m,ctd
+Van Essen,CTD-Divers,V8967,QU5_Mooring,60,2019/07/17 00:00:00.0 +00:00,,,QU5_Mooring_CTDDivers_60m,ctd
+Van Essen,CTD-Divers,V8975,QU5_Mooring,5,2019/07/17 00:00:00.0 +00:00,,,QU5_Mooring_CTDDivers_5m,ctd
