@@ -1,4 +1,4 @@
-instrument_manufacturer,instrument_model,instrument_sn,station,target_depth,deployment_time,comment,correction,db_table,table_type
+instrument_manufacturer,instrument_model,instrument_sn,station,fixed_depth,deployment_time,comment,correction,db_table,table_type
 Onset,Tidbit,20392462,QU5_Mooring,-0.5,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_Air,temperature
 Onset,Tidbit,20392463,QU5_Mooring,0.3,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_0_3m,temperature
 Onset,Tidbit,20392464,QU5_Mooring,2,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_2m,temperature
