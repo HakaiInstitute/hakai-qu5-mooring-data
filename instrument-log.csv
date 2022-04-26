@@ -15,7 +15,7 @@ Onset,Tidbit,20392473,QU5_Mooring,50,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_50
 Onset,Tidbit,20392474,QU5_Mooring,60,2018-04-10T09:00:00 -07:00,,,QU5_Mooring_60m,temperature
 PME,MiniDot,7450-034219,QU5_Mooring,1,2021-06-15T21:15:00 -00:00,,,QU5_Mooring_MiniDot_1m,minidot
 PME,MiniDot,7450-647102,QU5_Mooring,20,2021-06-15T21:15:00 -00:00,,,QU5_Mooring_MiniDot_20m,minidot
-PME,MiniDot,7450-814962,QU5_Mooring,60,2021-06-15T21:15:00 -00:00,,,QU5_Mooring_MiniDot_60,minidot
+PME,MiniDot,7450-814962,QU5_Mooring,60,2021-06-15T21:15:00 -00:00,,,QU5_Mooring_MiniDot_60m,minidot
 Van Essen,CTD-Divers,X2427,QU5_Mooring,1,2021-07-27T00:00:00 -08:00,,,QU5_Mooring_CTDDivers_1m,ctd
 Van Essen,CTD-Divers,X2431,QU5_Mooring,60,2021-07-27T00:00:00 -08:00,,,QU5_Mooring_CTDDivers_60m,ctd
 Van Essen,CTD-Divers,X2439,QU5_Mooring,20,2021-07-27T00:00:00 -08:00,,,QU5_Mooring_CTDDivers_20m,ctd
