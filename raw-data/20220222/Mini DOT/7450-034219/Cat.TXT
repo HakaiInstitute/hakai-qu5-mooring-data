@@ -1,0 +1,10 @@
+MiniDOT Logger Concatenated Data File
+Sensor:             7450-034219
+Concatenation Date: 2021Jun15 14:17:51 PDT
+
+DO concentration compensated for salinity: 0.0 (ppt)
+Saturation computed at elevation: 0.0 (meter)
+
+            Unix Timestamp,               UTC_Date_&_Time,         Pacific Standard Time,       Battery,   Temperature,  Dissolved Oxygen,  Dissolved Oxygen Saturation,             Q
+                  (Second),                        (none),                        (none),        (Volt),       (deg C),            (mg/l),                          (%),        (none)
+                1623791700,           2021-06-15 21:15:00,           2021-06-15 14:15:00,      3.350000,     23.776000,          8.231000,                    97.372597,      0.995000
