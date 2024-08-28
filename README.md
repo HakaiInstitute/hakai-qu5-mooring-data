@@ -1,5 +1,7 @@
 # QU5 mooring data
 Data from the temperature string mooring deployed near QU5 in Hayacinthe Bay, Quadra Island, BC
+
+Hakai Catalogue: https://catalogue.hakai.org/dataset/ca-cioos_7ddae37a-e706-45d2-8060-8306300a98c8
 ## References
 - [Processed median daily temperatures / since October, 2018](https://hecate.hakai.org/sn/p/viewsndata.pl?dataTable=1daySamples&measurements=QU5_Mooring.WaterTemp_0_3m_Med,QU5_Mooring.WaterTemp_2m_Med,QU5_Mooring.WaterTemp_5m_Med,QU5_Mooring.WaterTemp_7_5m_Med,QU5_Mooring.WaterTemp_10m_Med,QU5_Mooring.WaterTemp_15m_Med,QU5_Mooring.WaterTemp_20m_Med,QU5_Mooring.WaterTemp_25m_Med,QU5_Mooring.WaterTemp_30m_Med,QU5_Mooring.WaterTemp_40m_Med,QU5_Mooring.WaterTemp_50m_Med,QU5_Mooring.WaterTemp_60m_Med)
 - [Processed median daily temperatures / last year](https://hecate.hakai.org/sn/p/viewsndata.pl?dataTable=1daySamples&measurements=QU5_Mooring.WaterTemp_0_3m_Med,QU5_Mooring.WaterTemp_2m_Med,QU5_Mooring.WaterTemp_5m_Med,QU5_Mooring.WaterTemp_7_5m_Med,QU5_Mooring.WaterTemp_10m_Med,QU5_Mooring.WaterTemp_15m_Med,QU5_Mooring.WaterTemp_20m_Med,QU5_Mooring.WaterTemp_25m_Med,QU5_Mooring.WaterTemp_30m_Med,QU5_Mooring.WaterTemp_40m_Med,QU5_Mooring.WaterTemp_50m_Med,QU5_Mooring.WaterTemp_60m_Med&dateRange=last52weeks)
