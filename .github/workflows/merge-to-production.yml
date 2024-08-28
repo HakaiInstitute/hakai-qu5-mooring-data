@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
-      - uses: hakaiinstitute/hakai-datasets-repo-standard-tests@main
+      - uses: hakaiinstitute/hakai-datasets-repo-standard-tests@development
 
   production-merge:
     runs-on: ubuntu-latest
