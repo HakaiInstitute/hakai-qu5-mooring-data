@@ -13,6 +13,8 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - uses: hakaiinstitute/hakai-datasets-repo-standard-tests@development
+        with:
+          token: ${{ secrets.CI_TOKEN }}
 
   production-merge:
     runs-on: ubuntu-latest
