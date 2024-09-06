@@ -11,18 +11,19 @@ jobs:
   tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.9'
+          python-version: '3.11'
       - name: Install Hakai Tests
         run: |
           python -m pip install --upgrade pip
-          pip install git+https://HakaiInstitute:${{secrets.CI_TOKEN}}@github.com/HakaiInstitute/hakai-datasets-repo-standard-tests.git
+          pip install git+https://HakaiInstitute:$GITHUB_TOKEN@github.com/HakaiInstitute/hakai-datasets-repo-standard-tests.git
       - name: Test with pytest
         run: |
           pytest --pyargs hakai_data_repo_tests
+
 
   production-merge:
     runs-on: ubuntu-latest
