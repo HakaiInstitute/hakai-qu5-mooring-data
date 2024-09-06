@@ -2,3 +2,4 @@ README.md
 station-log.csv
 instrument-log.csv
 *.ipynb
+**/Wipers
