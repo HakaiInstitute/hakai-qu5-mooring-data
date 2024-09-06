@@ -4,11 +4,11 @@ data:
       'raw-data/**/*.csv',
       'raw-data/**/*.txt',
       'raw-data/**/*.MON',
-      'raw-data/**/*.DAT',
+      'raw-data/**/Star-Oddis/*.DAT',
       'processed-data/**/*.csv',
       'processed-data/**/*.txt',
       'processed-data/**/*.MON',
-      'processed-data/**/*.DAT',
+      'processed-data/**/Star-Oddis/*.DAT',
     ]
   recursive: true
 file_naming_convention: '.*'
