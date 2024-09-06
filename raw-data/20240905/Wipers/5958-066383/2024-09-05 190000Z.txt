@@ -1,0 +1,6 @@
+5958-066383
+OS REV: 2.30
+Type:   0, Scrub:   1, Angle:  45
+Timeout:  10, Threshold: 200
+Time (sec),  Bat (Volt),  T (deg C), Wipes (), Cal Wipe Time (sec), Wipe Time (sec), Start I (mA), Ave I (mA), Peak I (mA), Final I (mA), Rsource (Ohm)
+ 1725562800, +3.44, +26.608,    341,  +6.0,  +5.8,  +81.1,  +66.1,  +74.5,  212.1,  +0.9
