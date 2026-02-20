@@ -1,5 +1,6 @@
 # QU5 mooring data
-Data from the temperature string mooring deployed near QU5 in Hayacinthe Bay, Quadra Island, BC
+Data from the temperature string mooring deployed near QU5 in Hayacinthe Bay, Quadra Island, BC from 2018-2022, and a portion of 2024
+Also includes dissolved oxygen and conductivity from 2021-2022 and a portion of summer 2024.
 
 Hakai Catalogue: https://catalogue.hakai.org/dataset/ca-cioos_7ddae37a-e706-45d2-8060-8306300a98c8
 ## References
